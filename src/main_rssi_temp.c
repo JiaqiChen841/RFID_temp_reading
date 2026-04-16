@@ -25,6 +25,7 @@
 #define USE_TRANSPORT_LISTENER 0
 #endif
 
+
 // #define TMR_ENABLE_UHF 1
 
 #define usage()                                                                                 \
@@ -430,6 +431,7 @@ int readMemoryBank(TMR_Reader *rp, uint8_t antennaCount, uint8_t *antennaList,
 
 int main(int argc, char *argv[])
 {
+    //printf("I AM RUNNING THIS FILE\n");
     TMR_Reader r, *rp;
     TMR_Status ret;
 #ifdef TMR_ENABLE_UHF
@@ -545,17 +547,25 @@ int main(int argc, char *argv[])
         ret = TMR_paramGet(rp, TMR_PARAM_REGION_SUPPORTEDREGIONS, &regions);
         checkerr(rp, ret, __LINE__, "getting supported regions");
 
+        printf("Supported regions:\n");
+        for (int i = 0; i < regions.len; i++)
+        {
+            printf("Region[%d] = %d\n", i, regions.list[i]);
+        }
+
         if (regions.len < 1)
         {
             checkerr(rp, TMR_ERROR_INVALID_REGION, __LINE__, "Reader doesn't support any regions");
         }
-        region = regions.list[0];
+        region = regions.list[28];
         ret = TMR_paramSet(rp, TMR_PARAM_REGION_ID, &region);
         checkerr(rp, ret, 1, "setting region");
+
+        printf("Current region = %d\n", region);
     }
 
         TMR_uint32List freqList;
-        uint32_t freq = 950000;  // Example: 915 MHz in kHz (adjust for your region)
+        uint32_t freq = 930000;  // Example: 915 MHz in kHz (adjust for your region)
         uint32_t freqs[] = { freq };
 
         freqList.list = freqs;
@@ -644,6 +654,8 @@ int main(int argc, char *argv[])
             fprintf(stderr, "Failed to open CSV file: %s\n", csvFilename);
             return -1;
         }
+        /* Ensure rows are visible to realtime plotters immediately. */
+        setvbuf(csvFile, NULL, _IONBF, 0);
         fprintf(csvFile, "EPC,Timestamp,Data, DataType\n");
 
         ret = TMR_TagOp_init_GEN2_ReadData(&rssiOp,(TMR_GEN2_BANK_RESERVED), // Reserved memory bank rssi
@@ -666,12 +678,14 @@ int main(int argc, char *argv[])
                 printf("EPC: %s | Time: %s | RSSI: %.0f | Imped: %.0f\n", rssiResults[i].epcStr, rssiResults[i].timestamp, rssiResults[i].rssi, rssiResults[i].imped);
                 fprintf(csvFile, "%s,,%s,%.0f,%s\n", rssiResults[i].epcStr, rssiResults[i].timestamp, rssiResults[i].rssi, "rssi");
             }
+            fflush(csvFile);
             Sleep(10); // Sleep to avoid overwhelming the reader
             int numTempTags = readMemoryBank(rp, antennaCount, antennaList, &tempOp, &tempFilter, tempResults, MAX_TAGS, "temp");
             for (int i = 0; i < numTempTags; i++) {
                 printf("EPC: %s | Time: %s | Temp: %.2f°C\n", tempResults[i].epcStr, tempResults[i].timestamp, tempResults[i].temperature);
                 fprintf(csvFile, "%s,,%s,%.2f,%s\n", tempResults[i].epcStr, tempResults[i].timestamp, tempResults[i].temperature, "temp");
             }
+            fflush(csvFile);
             ULONGLONG iterEnd = GetTickCount64();
             int iterElapsed = (int)(iterEnd - iterStart);
             elapsed += iterElapsed;
