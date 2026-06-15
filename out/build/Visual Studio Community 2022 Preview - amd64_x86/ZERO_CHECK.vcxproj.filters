@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Xin\RFID_temp_reading\RFID_temp_reading\out\build\Visual Studio Community 2022 Preview - amd64_x86\CMakeFiles\9cff61f88d5b7bde85d952c73c82b7a4\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{1865D64B-371D-3491-8CF7-8D1D0365AFE1}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -565,7 +565,7 @@ int main(int argc, char *argv[])
     }
 
         TMR_uint32List freqList;
-        uint32_t freq = 930000;  // Example: 915 MHz in kHz (adjust for your region)
+        uint32_t freq = 915000;  // Example: 915 MHz in kHz (adjust for your region)
         uint32_t freqs[] = { freq };
 
         freqList.list = freqs;
@@ -656,7 +656,7 @@ int main(int argc, char *argv[])
         }
         /* Ensure rows are visible to realtime plotters immediately. */
         setvbuf(csvFile, NULL, _IONBF, 0);
-        fprintf(csvFile, "EPC,Timestamp,Data, DataType\n");
+        fprintf(csvFile, "EPC,Timestamp,Data,DataType\n");
 
         ret = TMR_TagOp_init_GEN2_ReadData(&rssiOp,(TMR_GEN2_BANK_RESERVED), // Reserved memory bank rssi
                                 0x0C,                   
@@ -676,14 +676,15 @@ int main(int argc, char *argv[])
             printf("\n--- RSSI Readings ---\n"); 
             for (int i = 0; i < numRssiTags; i++) {
                 printf("EPC: %s | Time: %s | RSSI: %.0f | Imped: %.0f\n", rssiResults[i].epcStr, rssiResults[i].timestamp, rssiResults[i].rssi, rssiResults[i].imped);
-                fprintf(csvFile, "%s,,%s,%.0f,%s\n", rssiResults[i].epcStr, rssiResults[i].timestamp, rssiResults[i].rssi, "rssi");
+                fprintf(csvFile, "%s,%s,%.0f,%s\n", rssiResults[i].epcStr, rssiResults[i].timestamp, rssiResults[i].imped, "imped");
+                fprintf(csvFile, "%s,%s,%.0f,%s\n", rssiResults[i].epcStr, rssiResults[i].timestamp, rssiResults[i].rssi, "rssi");
             }
             fflush(csvFile);
             Sleep(10); // Sleep to avoid overwhelming the reader
             int numTempTags = readMemoryBank(rp, antennaCount, antennaList, &tempOp, &tempFilter, tempResults, MAX_TAGS, "temp");
             for (int i = 0; i < numTempTags; i++) {
                 printf("EPC: %s | Time: %s | Temp: %.2f°C\n", tempResults[i].epcStr, tempResults[i].timestamp, tempResults[i].temperature);
-                fprintf(csvFile, "%s,,%s,%.2f,%s\n", tempResults[i].epcStr, tempResults[i].timestamp, tempResults[i].temperature, "temp");
+                fprintf(csvFile, "%s,%s,%.2f,%s\n", tempResults[i].epcStr, tempResults[i].timestamp, tempResults[i].temperature, "temp");
             }
             fflush(csvFile);
             ULONGLONG iterEnd = GetTickCount64();

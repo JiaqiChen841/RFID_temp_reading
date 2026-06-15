@@ -31,9 +31,16 @@ include_directories(${PROJECT_SOURCE_DIR}/include)
 
 
 
+set(MERCURYAPI_LIB "${PROJECT_SOURCE_DIR}/mercuryapi-1.37.2.24/c/proj/MercuryAPI/Release/MercuryAPI.lib")
+
 target_link_libraries(${PROJECT_NAME}
     PRIVATE
-    # "C:/Xin/RFID_temp_reading/mercuryapi-1.37.2.24/c/proj/MercuryAPI/Release/MercuryAPI.lib" # Full path to the .lib file
-    "${PROJECT_SOURCE_DIR}/mercuryapi-1.37.2.24/c/proj/MercuryAPI/Release/MercuryAPI.lib"
-    Ws2_32.lib        
+    "${MERCURYAPI_LIB}"
+    Ws2_32.lib
 )
+
+# Optional: dump per-tag calibration lines for temp_cali_data.h (see src/main_cali_read.c)
+add_executable(RFID_cali_read ${PROJECT_SOURCE_DIR}/src/main_cali_read.c)
+target_compile_definitions(RFID_cali_read PRIVATE TMR_ENABLE_UHF)
+target_include_directories(RFID_cali_read PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/include)
+target_link_libraries(RFID_cali_read PRIVATE "${MERCURYAPI_LIB}" Ws2_32.lib)

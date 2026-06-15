@@ -1,0 +1,40 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\yong\\Documents\\Xin\\mercuryapi-1.37.2.24\\c\\proj\\MercuryAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A25D7F76-93E0-435D-9C9F-36306CF5DE93}|MercuryAPI.vcxproj|C:\\Users\\yong\\Documents\\Xin\\mercuryapi-1.37.2.24\\c\\src\\api\\hex_bytes.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "hex_bytes.c",
+              "DocumentMoniker": "C:\\Users\\yong\\Documents\\Xin\\mercuryapi-1.37.2.24\\c\\src\\api\\hex_bytes.c",
+              "RelativeDocumentMoniker": "..\\..\\src\\api\\hex_bytes.c",
+              "ToolTip": "C:\\Users\\yong\\Documents\\Xin\\mercuryapi-1.37.2.24\\c\\src\\api\\hex_bytes.c",
+              "RelativeToolTip": "..\\..\\src\\api\\hex_bytes.c",
+              "ViewState": "AgIAADwAAAAAAAAAAAArwFgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-06-24T00:36:30.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

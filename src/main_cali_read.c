@@ -239,7 +239,10 @@ int readMemBanksFast(TMR_Reader *rp, uint8_t antennaCount, uint8_t *antennaList,
                 }
 
                 if (tagIndex != -1 && tagRecords[tagIndex].numReads == 0) {
-                    checkerr(rp, TMR_executeTagOp(rp, op, filter, &dataList), 1, "executing tag op");
+                    TMR_TagFilter epcFilter;
+                    TMR_TF_init_tag(&epcFilter, &trd.tag);
+                    dataList.len = 0;
+                    checkerr(rp, TMR_executeTagOp(rp, op, &epcFilter, &dataList), 1, "executing tag op");
                     TagReadRecord *rec = &tagRecords[tagIndex].records[0];  // Only keep one read per interval
                     rec->dataLen = dataList.len;
                     memcpy(rec->data, dataList.list, dataList.len);
@@ -407,7 +410,7 @@ int main(int argc, char *argv[])
         {
             checkerr(rp, TMR_ERROR_INVALID_REGION, __LINE__, "Reader doesn't support any regions");
         }
-        region = regions.list[0];
+        region = regions.list[28];
         ret = TMR_paramSet(rp, TMR_PARAM_REGION_ID, &region);
         checkerr(rp, ret, 1, "setting region");
 

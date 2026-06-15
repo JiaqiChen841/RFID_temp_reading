@@ -1,0 +1,56 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\yong\\Documents\\Xin\\mercuryapi-1.37.2.24\\c\\proj\\Samples\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7831EE43-7EAB-4FDE-8949-15B496968435}|ReadAllMemBanks-Gen2.vcxproj|C:\\Users\\yong\\Documents\\Xin\\mercuryapi-1.37.2.24\\c\\src\\samples\\readallmembanks-GEN2.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{072067C7-D3DC-4BDC-B5DC-2616EE152438}|ReadAsync.vcxproj|C:\\Users\\yong\\Documents\\Xin\\mercuryapi-1.37.2.24\\c\\src\\samples\\readasync.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "readallmembanks-GEN2.c",
+              "DocumentMoniker": "C:\\Users\\yong\\Documents\\Xin\\mercuryapi-1.37.2.24\\c\\src\\samples\\readallmembanks-GEN2.c",
+              "RelativeDocumentMoniker": "..\\..\\src\\samples\\readallmembanks-GEN2.c",
+              "ToolTip": "C:\\Users\\yong\\Documents\\Xin\\mercuryapi-1.37.2.24\\c\\src\\samples\\readallmembanks-GEN2.c",
+              "RelativeToolTip": "..\\..\\src\\samples\\readallmembanks-GEN2.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-06-24T19:48:36.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "readasync.c",
+              "DocumentMoniker": "C:\\Users\\yong\\Documents\\Xin\\mercuryapi-1.37.2.24\\c\\src\\samples\\readasync.c",
+              "RelativeDocumentMoniker": "..\\..\\src\\samples\\readasync.c",
+              "ToolTip": "C:\\Users\\yong\\Documents\\Xin\\mercuryapi-1.37.2.24\\c\\src\\samples\\readasync.c",
+              "RelativeToolTip": "..\\..\\src\\samples\\readasync.c",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAYwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-06-24T00:51:00.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

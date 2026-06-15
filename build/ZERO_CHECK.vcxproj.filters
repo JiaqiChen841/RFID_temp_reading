@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\RFID\RFID_temp_reading-main\RFID_temp_reading\build\CMakeFiles\c75e8327a892d8f69c687d06797fa2e1\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{0F9CE139-EE25-329F-92BF-03BC0D7BFBED}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

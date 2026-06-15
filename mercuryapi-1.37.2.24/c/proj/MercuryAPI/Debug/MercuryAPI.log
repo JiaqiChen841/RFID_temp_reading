@@ -1,0 +1,22 @@
+﻿  hex_bytes.c
+  llrp_reader.c
+  llrp_reader_l3.c
+  osdep_win32.c
+C:\Users\yong\Documents\Xin\mercuryapi-1.37.2.24\c\src\api\llrp_reader_l3.c(518,15): warning C5286: implicit conversion from enum type 'LLRP_EThingMagicRegionID' to enum type 'TMR_Region'; use an explicit cast to silence this warning
+C:\Users\yong\Documents\Xin\mercuryapi-1.37.2.24\c\src\api\llrp_reader_l3.c(1710,60): warning C5286: implicit conversion from enum type 'LLRP_EC1G2MValue' to enum type 'TMR_GEN2_TagEncoding'; use an explicit cast to silence this warning
+C:\Users\yong\Documents\Xin\mercuryapi-1.37.2.24\c\src\api\llrp_reader_l3.c(2135,31): warning C5286: implicit conversion from enum type 'LLRP_EProtocolID' to enum type 'TMR_TagProtocol'; use an explicit cast to silence this warning
+C:\Users\yong\Documents\Xin\mercuryapi-1.37.2.24\c\src\api\llrp_reader_l3.c(6870,31): warning C5286: implicit conversion from enum type 'LLRP_EProtocolID' to enum type 'TMR_TagProtocol'; use an explicit cast to silence this warning
+C:\Users\yong\Documents\Xin\mercuryapi-1.37.2.24\c\src\api\llrp_reader_l3.c(7249,25): warning C5286: implicit conversion from enum type 'TMR_SR_GEN2_QType' to enum type 'LLRP_EQType'; use an explicit cast to silence this warning
+  serial_reader.c
+  serial_reader_l3.c
+  serial_transport_llrp.c
+  serial_transport_tcp_win32.c
+  serial_transport_win32.c
+  tmr_loadsave_configuration.c
+  tmr_param.c
+  tmr_strerror.c
+  tmr_utils.c
+  tm_reader.c
+  tm_reader_async.c
+  Generating Code...
+  MercuryAPI.vcxproj -> C:\Users\yong\Documents\Xin\mercuryapi-1.37.2.24\c\proj\MercuryAPI\Release\MercuryAPI.lib

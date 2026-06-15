@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Xin\RFID_temp_reading\RFID_temp_reading\src\main_rssi_temp.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Xin\RFID_temp_reading\RFID_temp_reading\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{C567A366-861B-391C-9831-1175F531FB75}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

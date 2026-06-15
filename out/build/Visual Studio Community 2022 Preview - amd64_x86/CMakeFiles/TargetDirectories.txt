@@ -1,0 +1,3 @@
+C:/Xin/RFID_temp_reading/RFID_temp_reading/out/build/Visual Studio Community 2022 Preview - amd64_x86/CMakeFiles/RFID_temp_reading.dir
+C:/Xin/RFID_temp_reading/RFID_temp_reading/out/build/Visual Studio Community 2022 Preview - amd64_x86/CMakeFiles/ALL_BUILD.dir
+C:/Xin/RFID_temp_reading/RFID_temp_reading/out/build/Visual Studio Community 2022 Preview - amd64_x86/CMakeFiles/ZERO_CHECK.dir

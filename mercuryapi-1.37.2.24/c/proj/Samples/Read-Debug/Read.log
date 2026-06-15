@@ -1,0 +1,11 @@
+﻿  read.c
+read1.obj : error LNK2019: unresolved external symbol TMR_bytesToHex referenced in function main
+read1.obj : error LNK2019: unresolved external symbol TMR_RP_init_simple referenced in function main
+read1.obj : error LNK2019: unresolved external symbol TMR_create referenced in function main
+read1.obj : error LNK2019: unresolved external symbol TMR_paramSet referenced in function main
+read1.obj : error LNK2019: unresolved external symbol TMR_paramGet referenced in function main
+read1.obj : error LNK2019: unresolved external symbol TMR_strerr referenced in function checkerr
+read1.obj : error LNK2019: unresolved external symbol TMR_getTimeStamp referenced in function main
+read1.obj : error LNK2019: unresolved external symbol TMR_SR_cmdProbeBaudRate referenced in function main
+..\MercuryAPI\Release\MercuryAPI.lib : warning LNK4272: library machine type 'x86' conflicts with target machine type 'x64'
+C:\Users\yong\Documents\Xin\mercuryapi-1.37.2.24\c\proj\Samples\Read-Debug\Read.exe : fatal error LNK1120: 8 unresolved externals

@@ -1,0 +1,15 @@
+C:\Users\yong\Documents\Xin\mercuryapi-1.37.2.24\c\src\api\hex_bytes.c;C:\Users\yong\Documents\Xin\mercuryapi-1.37.2.24\c\proj\MercuryAPI\Debug\hex_bytes.obj
+C:\Users\yong\Documents\Xin\mercuryapi-1.37.2.24\c\src\api\llrp_reader.c;C:\Users\yong\Documents\Xin\mercuryapi-1.37.2.24\c\proj\MercuryAPI\Debug\llrp_reader.obj
+C:\Users\yong\Documents\Xin\mercuryapi-1.37.2.24\c\src\api\llrp_reader_l3.c;C:\Users\yong\Documents\Xin\mercuryapi-1.37.2.24\c\proj\MercuryAPI\Debug\llrp_reader_l3.obj
+C:\Users\yong\Documents\Xin\mercuryapi-1.37.2.24\c\src\api\osdep_win32.c;C:\Users\yong\Documents\Xin\mercuryapi-1.37.2.24\c\proj\MercuryAPI\Debug\osdep_win32.obj
+C:\Users\yong\Documents\Xin\mercuryapi-1.37.2.24\c\src\api\serial_reader.c;C:\Users\yong\Documents\Xin\mercuryapi-1.37.2.24\c\proj\MercuryAPI\Debug\serial_reader.obj
+C:\Users\yong\Documents\Xin\mercuryapi-1.37.2.24\c\src\api\serial_reader_l3.c;C:\Users\yong\Documents\Xin\mercuryapi-1.37.2.24\c\proj\MercuryAPI\Debug\serial_reader_l3.obj
+C:\Users\yong\Documents\Xin\mercuryapi-1.37.2.24\c\src\api\serial_transport_llrp.c;C:\Users\yong\Documents\Xin\mercuryapi-1.37.2.24\c\proj\MercuryAPI\Debug\serial_transport_llrp.obj
+C:\Users\yong\Documents\Xin\mercuryapi-1.37.2.24\c\src\api\serial_transport_tcp_win32.c;C:\Users\yong\Documents\Xin\mercuryapi-1.37.2.24\c\proj\MercuryAPI\Debug\serial_transport_tcp_win32.obj
+C:\Users\yong\Documents\Xin\mercuryapi-1.37.2.24\c\src\api\serial_transport_win32.c;C:\Users\yong\Documents\Xin\mercuryapi-1.37.2.24\c\proj\MercuryAPI\Debug\serial_transport_win32.obj
+C:\Users\yong\Documents\Xin\mercuryapi-1.37.2.24\c\src\api\tmr_loadsave_configuration.c;C:\Users\yong\Documents\Xin\mercuryapi-1.37.2.24\c\proj\MercuryAPI\Debug\tmr_loadsave_configuration.obj
+C:\Users\yong\Documents\Xin\mercuryapi-1.37.2.24\c\src\api\tmr_param.c;C:\Users\yong\Documents\Xin\mercuryapi-1.37.2.24\c\proj\MercuryAPI\Debug\tmr_param.obj
+C:\Users\yong\Documents\Xin\mercuryapi-1.37.2.24\c\src\api\tmr_strerror.c;C:\Users\yong\Documents\Xin\mercuryapi-1.37.2.24\c\proj\MercuryAPI\Debug\tmr_strerror.obj
+C:\Users\yong\Documents\Xin\mercuryapi-1.37.2.24\c\src\api\tmr_utils.c;C:\Users\yong\Documents\Xin\mercuryapi-1.37.2.24\c\proj\MercuryAPI\Debug\tmr_utils.obj
+C:\Users\yong\Documents\Xin\mercuryapi-1.37.2.24\c\src\api\tm_reader.c;C:\Users\yong\Documents\Xin\mercuryapi-1.37.2.24\c\proj\MercuryAPI\Debug\tm_reader.obj
+C:\Users\yong\Documents\Xin\mercuryapi-1.37.2.24\c\src\api\tm_reader_async.c;C:\Users\yong\Documents\Xin\mercuryapi-1.37.2.24\c\proj\MercuryAPI\Debug\tm_reader_async.obj

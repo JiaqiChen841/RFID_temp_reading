@@ -1,0 +1,4 @@
+C:/RFID/RFID_temp_reading-main/RFID_temp_reading/build/CMakeFiles/RFID_temp_reading.dir
+C:/RFID/RFID_temp_reading-main/RFID_temp_reading/build/CMakeFiles/RFID_cali_read.dir
+C:/RFID/RFID_temp_reading-main/RFID_temp_reading/build/CMakeFiles/ALL_BUILD.dir
+C:/RFID/RFID_temp_reading-main/RFID_temp_reading/build/CMakeFiles/ZERO_CHECK.dir
