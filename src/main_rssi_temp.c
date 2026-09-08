@@ -13,6 +13,7 @@
 #include <tmr_utils.h>
 #include <time.h>
 #include <windows.h>
+#include <conio.h>
 #include "temp_cali_data.h"
 
 #if WIN32
@@ -52,6 +53,39 @@ void checkerr(TMR_Reader *rp, TMR_Status ret, int exitval, const char *msg)
     {
         errx(exitval, "Error %s: %s\n", msg, TMR_strerr(rp, ret));
     }
+}
+
+bool readPowerFromConsole(int16_t *power)
+{
+    char line[64];
+    char *end = NULL;
+    long value;
+
+    if (!_kbhit())
+    {
+        return false;
+    }
+
+    if (NULL == fgets(line, sizeof(line), stdin))
+    {
+        return false;
+    }
+
+    value = strtol(line, &end, 10);
+    if (end == line)
+    {
+        printf("Power input ignored. Enter a number like 1850 for 18.5 dBm.\n");
+        return false;
+    }
+
+    if (value < 0 || value > 3300)
+    {
+        printf("Power input ignored. Expected 0 to 3300, e.g. 1850 for 18.5 dBm.\n");
+        return false;
+    }
+
+    *power = (int16_t)value;
+    return true;
 }
 
 void serialPrinter(bool tx, uint32_t dataLen, const uint8_t data[],
@@ -589,7 +623,8 @@ int main(int argc, char *argv[])
         ret = TMR_paramSet(rp, TMR_PARAM_RADIO_READPOWER, &maxPower);
         checkerr(rp, ret, 1, "Setting read power");
         TMR_paramGet(rp, TMR_PARAM_RADIO_READPOWER, &maxPower);
-        printf("Max supported power: %.1f dBm\n", maxPower / 100.0);
+        printf("Current read power: %.1f dBm\n", maxPower / 100.0);
+        printf("Type a new power in centi-dBm while reading, then press Enter (example: 1850 = 18.5 dBm).\n");
 
     {
         TMR_TagOp rssiOp, tempOp;
@@ -671,6 +706,15 @@ int main(int argc, char *argv[])
         int elapsed = 0;    
         while (1){
             ULONGLONG iterStart = GetTickCount64();
+            int16_t requestedPower = maxPower;
+
+            if (readPowerFromConsole(&requestedPower)) {
+                maxPower = requestedPower;
+                ret = TMR_paramSet(rp, TMR_PARAM_RADIO_READPOWER, &maxPower);
+                checkerr(rp, ret, 1, "Updating read power");
+                TMR_paramGet(rp, TMR_PARAM_RADIO_READPOWER, &maxPower);
+                printf("Updated read power: %.1f dBm\n", maxPower / 100.0);
+            }
 
             int numRssiTags = readMemoryBank(rp, antennaCount, antennaList, &rssiOp, &rssiFilter, rssiResults, MAX_TAGS, "rssi");
             printf("\n--- RSSI Readings ---\n"); 
